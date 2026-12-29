@@ -1,189 +1,146 @@
-<h1 align="center">Hi, I'm Hasin Almas Sifat 👋</h1>
+<h1 align="center">Hasin Almas Sifat 👋</h1>
 <h3 align="center">AI Researcher | Deep Learning Lead | Applied AI Engineer</h3>
 
 <p align="center"><em>Modeling language. Decoding decisions.</em></p>
 
 <p align="center">
-  <a href="https://almassifat.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=2800&amp;pause=650&amp;color=5E8DDF&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=680&amp;height=42&amp;lines=Building+evidence-grounded+AI+systems;Deep+learning+%E2%80%A2+NLP+%E2%80%A2+Computer+vision;From+research+to+reliable+AI+applications" alt="AI engineering, deep learning, multilingual NLP and computer vision" /></a>
+  <a href="https://almassifat.github.io/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=650&color=5E8DDF&center=true&vCenter=true&width=680&height=42&lines=Building+evidence-grounded+AI+systems;Deep+Learning+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision;From+research+to+reliable+AI+applications" alt="Typing animation" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://almassifat.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-214CCC?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://scholar.google.com/citations?user=hOtD55QAAAAJ&amp;hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/hasin-almas-sifat/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://www.researchgate.net/profile/Hasin-Sifat"><img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-008C7D?style=for-the-badge&amp;logo=researchgate&amp;logoColor=white" /></a>
-  <a href="https://orcid.org/0009-0004-4690-095X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-6B9028?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <a href="#engineering">AI Engineering</a> ·
-  <a href="#research">Research</a> ·
-  <a href="#toolkit">Tech Stack</a> ·
-  <a href="#activity">Activity</a> ·
-  <a href="#contact">Contact</a>
+  <a href="https://almassifat.github.io/"><img src="https://img.shields.io/badge/Portfolio-214CCC?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://scholar.google.com/citations?user=hOtD55QAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hasin-almas-sifat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.researchgate.net/profile/Hasin-Sifat"><img src="https://img.shields.io/badge/ResearchGate-008C7D?style=for-the-badge&logo=researchgate&logoColor=white" /></a>
+  <a href="https://orcid.org/0009-0004-4690-095X"><img src="https://img.shields.io/badge/ORCID-6B9028?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 🔬 About Me
 
-AI Researcher, Applied AI Engineer and Deep Learning Team Lead at [NEDAAS Lab](https://nedaas.org/). I work across the AI development lifecycle: data preparation, model design, training, evaluation, explainability, API integration and application development. My focus is on translating research into practical, reliable AI systems.
+**Deep Learning Team Lead at [NEDAAS Lab](https://nedaas.org/)**
 
-- **Generative AI & NLP:** LLM integration, prompt engineering, RAG, multilingual retrieval, Transformer fine-tuning.
-- **Computer Vision & Multimodal AI:** ViT, CNNs, attention mechanisms, image captioning, medical image segmentation and classification.
-- **Trustworthy & Efficient AI:** Model interpretability, hybrid ensembles, evaluation, latency and resource-aware model selection.
-- **Open to:** PhD opportunities, Research Associate positions, research collaborations and applied AI engineering roles.
+Research interests: Multimodal AI · Low-resource NLP · Explainable AI · Efficient Deep Learning · RAG
 
-<a name="engineering"></a>
+🎯 Open to PhD, Research Associate and AI Engineering opportunities.
 
-### ⚙️ Applied AI Engineering
+---
+
+### ⚙️ AI Engineering
 
 <p align="center">
-  <img src="./profile-assets/ai-workflow.svg" alt="Illustrative AI engineering lifecycle: data, model or retrieval, evaluation, API inference, human review" width="100%" />
+  <img src="./profile-assets/ai-workflow.svg" width="100%" alt="AI engineering workflow" />
 </p>
 
-| Project | Architecture & capabilities | Core stack |
+| Project | Focus | Technologies |
 |---|---|---|
-| 🩺 [MediAssist AI](https://github.com/almassifat/MediAssistAI) | Medical report understanding: PDF/image ingestion, OCR, regex-based field extraction, reference-range flagging, bilingual LLM explanations and contextual Q&A. | Python, FastAPI, Streamlit, Groq API, Google Vision API, Tesseract, Pillow, pdf2image, Pydantic |
-| 💬 [Relay AI](https://github.com/almassifat/Relay-AI) | Bilingual RAG copilot: document chunking, BM25, character-level TF-IDF, reciprocal rank fusion, citation checks, human review and retrieval evaluation. | Python, FastAPI, Uvicorn, scikit-learn, Groq API, pypdf, SQLite, HTML/CSS/JavaScript |
-| 🤖 [GenAI Assistant](https://github.com/almassifat/Gen-AI-Assistant-) | Modular LLM service with REST endpoints, reusable prompt templates, validated schemas, provider configuration and an interactive UI. | Python, FastAPI, Uvicorn, Streamlit, OpenAI SDK, Groq, Pydantic, python-dotenv |
+| 🩺 [MediAssist AI](https://github.com/almassifat/MediAssistAI) | Medical report understanding | FastAPI, Groq, OCR, Streamlit |
+| 💬 [Relay AI](https://github.com/almassifat/Relay-AI) | Multilingual RAG copilot | BM25, TF-IDF, Groq, SQLite |
+| 🤖 [GenAI Assistant](https://github.com/almassifat/Gen-AI-Assistant-) | Modular LLM services | FastAPI, OpenAI SDK, Pydantic |
 
 <details>
-<summary><strong>🩺 Explore MediAssist AI — OCR to LLM pipeline</strong></summary>
+<summary>🔍 Explore engineering pipelines</summary>
 
-```text
-Report image or PDF
-  → OCR + preprocessing
-  → Structured laboratory values and reference ranges
-  → Groq-powered bilingual explanation
-  → Streamlit interface and contextual Q&A
-```
-
-**Engineering decisions:** Separate OCR, parsing, LLM inference and interface services; preserve extracted data for inspection. It is an explanatory prototype, not a substitute for clinical judgment.
-
-[Explore source code and architecture](https://github.com/almassifat/MediAssistAI)
+- **MediAssist:** PDF → OCR → Structured extraction → LLM → UI
+- **Relay:** Documents → Hybrid retrieval → LLM → Citation checks → Human review
+- **GenAI Assistant:** Input → Prompt templates → LLM API → Response
 
 </details>
 
-<details>
-<summary><strong>💬 Explore Relay AI — evidence-grounded RAG</strong></summary>
+### 🧠 Research & Machine Learning
 
-```text
-Policy documents → extraction / chunking → SQLite
-       Query → BM25 + character TF-IDF → rank fusion
-       Retrieved passages → Groq → citation checks → human review
-```
-
-**Engineering decisions:** Sparse hybrid retrieval, multilingual handling, evidence validation and reproducible retrieval diagnostics; REST endpoints and a local compatibility backend.
-
-[Explore source code and architecture](https://github.com/almassifat/Relay-AI#system-architecture)
-
-</details>
-
-<details>
-<summary><strong>🤖 Explore GenAI Assistant — modular LLM services</strong></summary>
-
-- FastAPI routes for topic explanation, question answering and summarization.
-- Pydantic request/response schemas, reusable prompt templates, OpenAI-compatible provider configuration and a Streamlit UI.
-
-[Explore source code](https://github.com/almassifat/Gen-AI-Assistant-)
-
-</details>
-
-<a name="research"></a>
-
-### 🧠 Machine Learning & Research Implementations
-
-| Project | Model architecture / research contribution | Libraries & tools |
-|---|---|---|
-| 🧠 [BrainX-SegNet](https://github.com/almassifat/BrainX-SegNet) | Multi-task MRI analysis using a CNN encoder, CBAM, lightweight Transformer bottleneck, U-Net decoder and soft-mask-guided classification. | Python, TensorFlow/Keras, OpenCV, scikit-learn, NumPy, Pandas |
-| 🖼️ [Bangla Image Captioning](https://github.com/almassifat/Image-Caption-generation_Vision-Transformer-) | Vision Transformer encoder, gated cross-attention fusion and Transformer decoder for Bangla image-to-text generation; BNLIT dataset. | Python, PyTorch, torchvision, SentencePiece, NLTK, Pillow |
-| 📈 [BrainXAI](https://github.com/almassifat/BRAINXAI) | EEG emotion classification with a feature-based MLP, LIME explanations and model evaluation. | Python, PyTorch, LIME, scikit-learn, NumPy, Pandas |
-| 🗂️ [BanglaDial-Abuse](https://github.com/almassifat/Bangla-Regional-Dialect-Abusive-Dataset) | Corpus-grounded synthetic research dataset: 1,000 balanced examples across four regional Bangla varieties. | Bengali-script text, XLSX, Python/Pandas and scikit-learn usage examples |
-| 📝 [BERT Variant Analysis](https://github.com/almassifat/NLP-BERT-Variant-Analysis) | Comparative IMDb sentiment classification across BERT, RoBERTa, DistilBERT, ALBERT and XLNet. | Python, PyTorch, Hugging Face Transformers |
-| 📊 [MLP-XGBoost Ensemble](https://github.com/almassifat/MLP-XGBoost-Ensemble-Model) | Text embeddings and engineered numerical features; MLP + gradient boosting with probability averaging and SHAP analysis. | Python, PyTorch, Hugging Face, XGBoost, SHAP |
-
-<details>
-<summary><strong>🔍 Explore model architectures and evaluation</strong></summary>
-
-| Research direction | Techniques |
+| Project | Technologies |
 |---|---|
-| Medical imaging | CNN + CBAM + Transformer bottleneck, U-Net decoding and segmentation-guided classification. |
-| Vision-language alignment | ViT encoder, gated cross-attention and Transformer decoding for Bangla captions. |
-| Explainability | LIME for EEG models and SHAP for feature-level interpretation in hybrid ensembles. |
-| Transformer benchmarking | BERT-family fine-tuning, F1, MCC and ROC-AUC-based comparisons. |
+| [BrainX-SegNet](https://github.com/almassifat/BrainX-SegNet) | CNN, CBAM, Transformer, U-Net, TensorFlow |
+| [Bangla Image Captioning](https://github.com/almassifat/Image-Caption-generation_Vision-Transformer-) | ViT, Cross-Attention, PyTorch |
+| [BrainXAI](https://github.com/almassifat/BRAINXAI) | EEG, PyTorch, LIME |
+| [BanglaDial-Abuse](https://github.com/almassifat/Bangla-Regional-Dialect-Abusive-Dataset) | Bangla NLP, Dataset Engineering |
+| [BERT Variant Analysis](https://github.com/almassifat/NLP-BERT-Variant-Analysis) | Hugging Face, Transformers |
+| [MLP-XGBoost Ensemble](https://github.com/almassifat/MLP-XGBoost-Ensemble-Model) | PyTorch, XGBoost, SHAP |
 
-[View publications and research questions](https://almassifat.github.io/#research-questions)
+<details>
+<summary>📂 Additional projects</summary>
+
+- [Athlete Fitness Tracker](https://github.com/almassifat/Athlete-Fitness-Tracker-) — PHP, MySQL, Chart.js
+- [Space Sentials](https://github.com/almassifat/Space-Sentials-GLUT) — C++, OpenGL
+- [Computer Vision Experiments](https://github.com/almassifat/CVPR)
+- [Research Portfolio](https://almassifat.github.io/) — React, TypeScript, Vite, GSAP
 
 </details>
 
-**Additional software projects:** [Athlete Fitness Tracker](https://github.com/almassifat/Athlete-Fitness-Tracker-) — PHP, MySQL, MVC, AJAX, Chart.js · [Space Sentials](https://github.com/almassifat/Space-Sentials-GLUT) — C++ and OpenGL/GLUT · [Research Portfolio](https://almassifat.github.io/) — React, TypeScript, Vite, GSAP and GitHub Pages · [Computer Vision experiments](https://github.com/almassifat/CVPR).
+---
 
-<a name="toolkit"></a>
+### 🛠️ Technical Toolkit
 
-### 🛠️ Languages & Technical Toolkit
+**Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+**AI & Machine Learning**
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-17624D?style=flat-square)
+
+**AI Engineering & Deployment**
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-| Domain | Languages, libraries & tools |
-|---|---|
-| **Programming & scripting** | Python, C++, Java, C#, JavaScript, TypeScript, PHP |
-| **Web & data languages** | SQL, HTML5, CSS3 |
-| **Deep learning & ML** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost |
-| **NLP & Generative AI** | Hugging Face Transformers, SentencePiece, NLTK, Groq API, OpenAI SDK |
-| **Computer vision & OCR** | OpenCV, torchvision, Pillow, Tesseract, pytesseract, pdf2image, Google Vision API |
-| **Data science & XAI** | NumPy, Pandas, Matplotlib, Plotly, SHAP, LIME |
-| **Backend & integration** | FastAPI, Uvicorn, Pydantic, HTTPX, Requests, python-dotenv, REST APIs |
-| **Databases & frontend** | SQLite, MySQL, Streamlit, React, Vite, GSAP, Chart.js |
-| **Development & testing** | Git, GitHub, GitHub Actions, Jupyter, Google Colab, VS Code, unittest |
-| **Additional tools** | Docker, Jira, Roboflow |
+**Data Science & Computer Vision**
 
-<details open>
-<summary><strong>🧪 Engineering Practice</strong></summary>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-224F9C?style=flat-square)
+![LIME](https://img.shields.io/badge/LIME-659D32?style=flat-square)
 
-- Data ingestion, preprocessing, feature engineering and reproducible experiments
-- Transformer-based model development, fine-tuning and comparative evaluation
-- Model evaluation with F1, MCC, ROC-AUC and confusion matrices; SHAP and LIME analysis
-- REST API design, modular service architecture, input validation, provider abstraction and configuration management
-- Retrieval diagnostics, automated backend tests and GitHub Actions workflows
-- Research prototypes intended for evaluation and human review, with documented deployment and validation limitations
+**Databases & Web**
 
-</details>
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-### 🏆 Research and Recognition
+---
 
-- 🏅 **Best Paper Award** — CITIC 2025, Malaysia ([AIUB announcement](https://www.aiub.edu/aiub-students-win-best-paper-award-at-citic-2025-malaysia)).
-- 🔬 **Research grant** — National BioMed Health ResearchCon 2025 (team award).
-- 📄 Explore my [research agenda and publication library](https://almassifat.github.io/#publications).
+### 🏆 Research & Recognition
 
-<a name="contact"></a>
+- **Best Paper Award** — CITIC 2025, Malaysia
+- **Research Grant** — National BioMed Health ResearchCon 2025 (Team)
+- [Research publications and agenda ↗](https://almassifat.github.io/#publications)
 
-### ✉️ Contact
-
-[![Email](https://img.shields.io/badge/Email-hasin.almas.sifat%40gmail.com-344766?style=flat-square&logo=gmail&logoColor=white)](mailto:hasin.almas.sifat@gmail.com)
-
-**Portfolio:** [almassifat.github.io](https://almassifat.github.io/)
-
-<a name="activity"></a>
+---
 
 ### 📊 GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/almassifat?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=almassifat&amp;theme=transparent&amp;hide_border=true&amp;show_icons=true" alt="GitHub activity statistics" /></a>
-  <a href="https://github.com/almassifat?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=almassifat&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Public repository language breakdown" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=almassifat&theme=transparent&hide_border=true&show_icons=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=almassifat&layout=compact&theme=transparent&hide_border=true" width="40%" alt="Repository Languages" />
 </p>
 
+---
+
 <p align="center">
-  <a href="https://github.com/almassifat?tab=repositories">Browse all repositories</a> ·
-  <a href="https://almassifat.github.io/">Explore full portfolio</a>
+  <a href="mailto:hasin.almas.sifat@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://almassifat.github.io/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-214CCC?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
